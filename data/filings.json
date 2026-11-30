@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-11-27T17:35:19.769Z",
+  "retrievedAt": "2026-11-30T02:44:30.403Z",
   "filings": [
     {
       "rcept_no": "20261127800259",
@@ -489,14 +489,6 @@
       "title": "수시공시의무관련사항(공정공시)              ",
       "filed_at": "2026-11-13",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113801914",
-      "category": []
-    },
-    {
-      "rcept_no": "20261112800726",
-      "ticker": "334890",
-      "title": "주주총회소집결의              ",
-      "filed_at": "2026-11-12",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800726",
       "category": []
     }
   ]
