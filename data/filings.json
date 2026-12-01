@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-11-30T20:27:09.935Z",
+  "retrievedAt": "2026-12-01T09:57:29.166Z",
   "filings": [
     {
       "rcept_no": "20261130001258",
@@ -515,22 +515,6 @@
       "title": "주요사항보고서(해산사유발생)",
       "filed_at": "2026-11-16",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000179",
-      "category": []
-    },
-    {
-      "rcept_no": "20261116000212",
-      "ticker": "140910",
-      "title": "분기보고서 (2026.09)",
-      "filed_at": "2026-11-16",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000212",
-      "category": []
-    },
-    {
-      "rcept_no": "20261116801846",
-      "ticker": "404990",
-      "title": "기업설명회(IR)개최(안내공시)              ",
-      "filed_at": "2026-11-16",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116801846",
       "category": []
     }
   ]
