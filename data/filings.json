@@ -1,6 +1,14 @@
 {
-  "retrievedAt": "2026-12-01T09:57:29.166Z",
+  "retrievedAt": "2026-12-02T04:51:14.036Z",
   "filings": [
+    {
+      "rcept_no": "20261201800803",
+      "ticker": "348950",
+      "title": "[기재정정]주주총회소집결의              ",
+      "filed_at": "2026-12-01",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800803",
+      "category": []
+    },
     {
       "rcept_no": "20261130001258",
       "ticker": "451800",
@@ -507,14 +515,6 @@
       "title": "임시주주총회결과              ",
       "filed_at": "2026-11-16",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800308",
-      "category": []
-    },
-    {
-      "rcept_no": "20261116000179",
-      "ticker": "417310",
-      "title": "주요사항보고서(해산사유발생)",
-      "filed_at": "2026-11-16",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000179",
       "category": []
     }
   ]
