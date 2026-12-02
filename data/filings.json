@@ -1,6 +1,38 @@
 {
-  "retrievedAt": "2026-12-02T04:51:14.036Z",
+  "retrievedAt": "2026-12-02T16:50:03.117Z",
   "filings": [
+    {
+      "rcept_no": "20261202000359",
+      "ticker": "395400",
+      "title": "주주총회소집공고",
+      "filed_at": "2026-12-02",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000359",
+      "category": []
+    },
+    {
+      "rcept_no": "20261202800405",
+      "ticker": "395400",
+      "title": "주주총회소집결의              ",
+      "filed_at": "2026-12-02",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800405",
+      "category": []
+    },
+    {
+      "rcept_no": "20261202000415",
+      "ticker": "377190",
+      "title": "사업보고서 (2026.09)",
+      "filed_at": "2026-12-02",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000415",
+      "category": []
+    },
+    {
+      "rcept_no": "20261202800609",
+      "ticker": "377190",
+      "title": "감사보고서제출              ",
+      "filed_at": "2026-12-02",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800609",
+      "category": []
+    },
     {
       "rcept_no": "20261201800803",
       "ticker": "348950",
@@ -457,64 +489,6 @@
       "title": "사업보고서 (2026.08)",
       "filed_at": "2026-11-18",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000327",
-      "category": []
-    },
-    {
-      "rcept_no": "20261116002246",
-      "ticker": "348950",
-      "title": "반기보고서 (2026.09)",
-      "filed_at": "2026-11-17",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116002246",
-      "category": []
-    },
-    {
-      "rcept_no": "20261117800514",
-      "ticker": "481850",
-      "title": "감사보고서제출              ",
-      "filed_at": "2026-11-17",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117800514",
-      "category": []
-    },
-    {
-      "rcept_no": "20261117800548",
-      "ticker": "451800",
-      "title": "매출액또는손익구조30%(대규모법인은15%)이상변경              ",
-      "filed_at": "2026-11-17",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117800548",
-      "category": []
-    },
-    {
-      "rcept_no": "20261117800615",
-      "ticker": "357430",
-      "title": "자본잠식50%이상또는매출액50억원미만사실발생              ",
-      "filed_at": "2026-11-17",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117800615",
-      "category": []
-    },
-    {
-      "rcept_no": "20261117800594",
-      "ticker": "334890",
-      "title": "[기재정정]부동산투자회사자금차입              ",
-      "filed_at": "2026-11-17",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117800594",
-      "category": [
-        "차입/만기"
-      ]
-    },
-    {
-      "rcept_no": "20261116800247",
-      "ticker": "448730",
-      "title": "기타경영사항(자율공시)              ",
-      "filed_at": "2026-11-16",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800247",
-      "category": []
-    },
-    {
-      "rcept_no": "20261116800308",
-      "ticker": "417310",
-      "title": "임시주주총회결과              ",
-      "filed_at": "2026-11-16",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800308",
       "category": []
     }
   ]
