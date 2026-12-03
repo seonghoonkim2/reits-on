@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-03T09:18:04.744Z",
+  "retrievedAt": "2026-12-03T21:00:40.946Z",
   "filings": [
     {
       "rcept_no": "20261203800322",
@@ -25,6 +25,14 @@
       "title": "기타경영사항(자율공시)(종속회사의주요경영사항)              ",
       "filed_at": "2026-12-03",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800409",
+      "category": []
+    },
+    {
+      "rcept_no": "20261203800768",
+      "ticker": "348950",
+      "title": "기타경영사항(자율공시)              ",
+      "filed_at": "2026-12-03",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800768",
       "category": []
     },
     {
@@ -458,16 +466,6 @@
       "filed_at": "2026-11-20",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120800929",
       "category": []
-    },
-    {
-      "rcept_no": "20261119800562",
-      "ticker": "395400",
-      "title": "부동산투자회사자금차입              ",
-      "filed_at": "2026-11-19",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119800562",
-      "category": [
-        "차입/만기"
-      ]
     }
   ]
 }
