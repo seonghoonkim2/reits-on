@@ -1,6 +1,30 @@
 {
-  "retrievedAt": "2026-12-03T21:00:40.946Z",
+  "retrievedAt": "2026-12-04T10:41:14.435Z",
   "filings": [
+    {
+      "rcept_no": "20261204800714",
+      "ticker": "481850",
+      "title": "기타경영사항(자율공시)              ",
+      "filed_at": "2026-12-04",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800714",
+      "category": []
+    },
+    {
+      "rcept_no": "20261204800579",
+      "ticker": "400760",
+      "title": "기타경영사항(자율공시)              ",
+      "filed_at": "2026-12-04",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800579",
+      "category": []
+    },
+    {
+      "rcept_no": "20261204800560",
+      "ticker": "338100",
+      "title": "기타경영사항(자율공시)              ",
+      "filed_at": "2026-12-04",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800560",
+      "category": []
+    },
     {
       "rcept_no": "20261203800322",
       "ticker": "357430",
