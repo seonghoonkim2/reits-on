@@ -1,6 +1,32 @@
 {
-  "retrievedAt": "2026-12-04T10:41:14.435Z",
+  "retrievedAt": "2026-12-07T20:56:45.999Z",
   "filings": [
+    {
+      "rcept_no": "20261207800706",
+      "ticker": "396690",
+      "title": "[기재정정]자본잠식50%이상또는매출액50억원미만사실발생              ",
+      "filed_at": "2026-12-07",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800706",
+      "category": []
+    },
+    {
+      "rcept_no": "20261207800541",
+      "ticker": "395400",
+      "title": "부동산투자회사자금차입              ",
+      "filed_at": "2026-12-07",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800541",
+      "category": [
+        "차입/만기"
+      ]
+    },
+    {
+      "rcept_no": "20261207000263",
+      "ticker": "348950",
+      "title": "주주총회소집공고",
+      "filed_at": "2026-12-07",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000263",
+      "category": []
+    },
     {
       "rcept_no": "20261204800714",
       "ticker": "481850",
