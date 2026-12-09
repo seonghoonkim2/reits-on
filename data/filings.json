@@ -1,6 +1,30 @@
 {
-  "retrievedAt": "2026-12-08T19:40:36.889Z",
+  "retrievedAt": "2026-12-09T22:40:38.759Z",
   "filings": [
+    {
+      "rcept_no": "20261209800637",
+      "ticker": "395400",
+      "title": "감사보고서제출              ",
+      "filed_at": "2026-12-09",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800637",
+      "category": []
+    },
+    {
+      "rcept_no": "20261209800401",
+      "ticker": "357120",
+      "title": "최대주주변경              ",
+      "filed_at": "2026-12-09",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800401",
+      "category": []
+    },
+    {
+      "rcept_no": "20261209000476",
+      "ticker": "395400",
+      "title": "사업보고서 (2026.09)",
+      "filed_at": "2026-12-09",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000476",
+      "category": []
+    },
     {
       "rcept_no": "20261208000127",
       "ticker": "396690",
@@ -495,22 +519,6 @@
       "title": "임시주주총회결과              ",
       "filed_at": "2026-11-24",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800845",
-      "category": []
-    },
-    {
-      "rcept_no": "20261123000341",
-      "ticker": "395400",
-      "title": "[기재정정]지급수단별ㆍ지급기간별지급금액및분쟁조정기구에관한사항",
-      "filed_at": "2026-11-23",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000341",
-      "category": []
-    },
-    {
-      "rcept_no": "20261123000289",
-      "ticker": "293940",
-      "title": "주주총회소집공고",
-      "filed_at": "2026-11-23",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000289",
       "category": []
     }
   ]
