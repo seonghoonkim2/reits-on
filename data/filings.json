@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-10T09:44:34.565Z",
+  "retrievedAt": "2026-12-11T00:31:15.189Z",
   "filings": [
     {
       "rcept_no": "20261210800300",
@@ -7,6 +7,14 @@
       "title": "기타경영사항(자율공시)              ",
       "filed_at": "2026-12-10",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800300",
+      "category": []
+    },
+    {
+      "rcept_no": "20261210800875",
+      "ticker": "377190",
+      "title": "정기주주총회결과              ",
+      "filed_at": "2026-12-10",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800875",
       "category": []
     },
     {
