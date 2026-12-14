@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-11T10:55:52.043Z",
+  "retrievedAt": "2026-12-14T09:32:11.679Z",
   "filings": [
     {
       "rcept_no": "20261211800238",
@@ -469,14 +469,6 @@
       "title": "정기주주총회결과              ",
       "filed_at": "2026-11-27",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800989",
-      "category": []
-    },
-    {
-      "rcept_no": "20261126800354",
-      "ticker": "481850",
-      "title": "정기주주총회결과              ",
-      "filed_at": "2026-11-26",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800354",
       "category": []
     }
   ]
