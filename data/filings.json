@@ -1,6 +1,262 @@
 {
-  "retrievedAt": "2026-12-14T09:32:11.679Z",
+  "retrievedAt": "2026-12-15T15:26:56.446Z",
   "filings": [
+    {
+      "rcept_no": "20261215800599",
+      "ticker": "448730",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800599",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261215800595",
+      "ticker": "448730",
+      "title": "[기재정정]부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800595",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261215800593",
+      "ticker": "448730",
+      "title": "[기재정정]부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800593",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261215800591",
+      "ticker": "448730",
+      "title": "[기재정정]부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800591",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261215000156",
+      "ticker": "396690",
+      "title": "사업보고서 (2026.09)",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000156",
+      "category": []
+    },
+    {
+      "rcept_no": "20261215800533",
+      "ticker": "396690",
+      "title": "감사보고서제출              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800533",
+      "category": []
+    },
+    {
+      "rcept_no": "20261215000404",
+      "ticker": "451800",
+      "title": "주주총회소집공고",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000404",
+      "category": []
+    },
+    {
+      "rcept_no": "20261215000390",
+      "ticker": "432320",
+      "title": "반기보고서 (2026.10)",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000390",
+      "category": []
+    },
+    {
+      "rcept_no": "20261215801714",
+      "ticker": "481850",
+      "title": "기업설명회(IR)개최(안내공시)              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801714",
+      "category": []
+    },
+    {
+      "rcept_no": "20261215801672",
+      "ticker": "481850",
+      "title": "수시공시의무관련사항(공정공시)              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801672",
+      "category": []
+    },
+    {
+      "rcept_no": "20261215801807",
+      "ticker": "451800",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801807",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261215801805",
+      "ticker": "451800",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801805",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261215801803",
+      "ticker": "451800",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801803",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261215801800",
+      "ticker": "451800",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801800",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261215801797",
+      "ticker": "451800",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801797",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261215801791",
+      "ticker": "451800",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801791",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261215801785",
+      "ticker": "451800",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801785",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261215801782",
+      "ticker": "451800",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801782",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261215801779",
+      "ticker": "451800",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801779",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261215801750",
+      "ticker": "451800",
+      "title": "주주총회소집결의              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801750",
+      "category": []
+    },
+    {
+      "rcept_no": "20261215801743",
+      "ticker": "451800",
+      "title": "부동산투자회사금전배당결정              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801743",
+      "category": [
+        "배당"
+      ]
+    },
+    {
+      "rcept_no": "20261215801516",
+      "ticker": "451800",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801516",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261215801793",
+      "ticker": "357430",
+      "title": "주주총회소집결의              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801793",
+      "category": []
+    },
+    {
+      "rcept_no": "20261215000504",
+      "ticker": "357430",
+      "title": "주주총회소집공고",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000504",
+      "category": []
+    },
+    {
+      "rcept_no": "20261215801698",
+      "ticker": "357430",
+      "title": "부동산투자회사금전배당결정              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801698",
+      "category": [
+        "배당"
+      ]
+    },
+    {
+      "rcept_no": "20261215801810",
+      "ticker": "348950",
+      "title": "기타경영사항(자율공시)              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801810",
+      "category": []
+    },
+    {
+      "rcept_no": "20261215801539",
+      "ticker": "350520",
+      "title": "기업설명회(IR)개최(안내공시)              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801539",
+      "category": []
+    },
+    {
+      "rcept_no": "20261215801695",
+      "ticker": "334890",
+      "title": "기업설명회(IR)개최(안내공시)              ",
+      "filed_at": "2026-12-15",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801695",
+      "category": []
+    },
     {
       "rcept_no": "20261211800238",
       "ticker": "404990",
@@ -239,236 +495,6 @@
       "title": "[기재정정]주주총회소집결의              ",
       "filed_at": "2026-12-01",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800803",
-      "category": []
-    },
-    {
-      "rcept_no": "20261130001258",
-      "ticker": "451800",
-      "title": "주주총회소집공고",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001258",
-      "category": []
-    },
-    {
-      "rcept_no": "20261130800554",
-      "ticker": "451800",
-      "title": "부동산투자회사부동산취득              ",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800554",
-      "category": [
-        "자산"
-      ]
-    },
-    {
-      "rcept_no": "20261130800541",
-      "ticker": "451800",
-      "title": "부동산투자회사자금차입              ",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800541",
-      "category": [
-        "차입/만기"
-      ]
-    },
-    {
-      "rcept_no": "20261130800536",
-      "ticker": "451800",
-      "title": "[기재정정]부동산투자회사부동산임대              ",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800536",
-      "category": [
-        "임차인/공실"
-      ]
-    },
-    {
-      "rcept_no": "20261130800533",
-      "ticker": "451800",
-      "title": "[기재정정]부동산투자회사부동산임대              ",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800533",
-      "category": [
-        "임차인/공실"
-      ]
-    },
-    {
-      "rcept_no": "20261130800531",
-      "ticker": "451800",
-      "title": "[기재정정]부동산투자회사부동산임대              ",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800531",
-      "category": [
-        "임차인/공실"
-      ]
-    },
-    {
-      "rcept_no": "20261130800527",
-      "ticker": "451800",
-      "title": "[기재정정]부동산투자회사부동산임대              ",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800527",
-      "category": [
-        "임차인/공실"
-      ]
-    },
-    {
-      "rcept_no": "20261130800522",
-      "ticker": "451800",
-      "title": "[기재정정]부동산투자회사부동산임대              ",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800522",
-      "category": [
-        "임차인/공실"
-      ]
-    },
-    {
-      "rcept_no": "20261130800518",
-      "ticker": "451800",
-      "title": "[기재정정]부동산투자회사부동산임대              ",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800518",
-      "category": [
-        "임차인/공실"
-      ]
-    },
-    {
-      "rcept_no": "20261130800517",
-      "ticker": "451800",
-      "title": "[기재정정]부동산투자회사부동산임대              ",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800517",
-      "category": [
-        "임차인/공실"
-      ]
-    },
-    {
-      "rcept_no": "20261130800516",
-      "ticker": "451800",
-      "title": "[기재정정]부동산투자회사부동산임대              ",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800516",
-      "category": [
-        "임차인/공실"
-      ]
-    },
-    {
-      "rcept_no": "20261130800515",
-      "ticker": "451800",
-      "title": "부동산투자회사부동산임대              ",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800515",
-      "category": [
-        "임차인/공실"
-      ]
-    },
-    {
-      "rcept_no": "20261130001587",
-      "ticker": "451800",
-      "title": "특수관계인으로부터부동산매수",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001587",
-      "category": []
-    },
-    {
-      "rcept_no": "20261130800618",
-      "ticker": "451800",
-      "title": "[기재정정]부동산투자회사부동산임대              ",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800618",
-      "category": [
-        "임차인/공실"
-      ]
-    },
-    {
-      "rcept_no": "20261130801214",
-      "ticker": "357120",
-      "title": "수시공시의무관련사항(공정공시)              ",
-      "filed_at": "2026-11-30",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130801214",
-      "category": []
-    },
-    {
-      "rcept_no": "20261127800259",
-      "ticker": "0030R0",
-      "title": "기타경영사항(자율공시)              ",
-      "filed_at": "2026-11-27",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800259",
-      "category": []
-    },
-    {
-      "rcept_no": "20261127001270",
-      "ticker": "293940",
-      "title": "사업보고서 (2026.09)",
-      "filed_at": "2026-11-27",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270",
-      "category": []
-    },
-    {
-      "rcept_no": "20261127800486",
-      "ticker": "293940",
-      "title": "감사보고서제출              ",
-      "filed_at": "2026-11-27",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800486",
-      "category": []
-    },
-    {
-      "rcept_no": "20261127800745",
-      "ticker": "396690",
-      "title": "부동산투자회사금전배당결정              ",
-      "filed_at": "2026-11-27",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800745",
-      "category": [
-        "배당"
-      ]
-    },
-    {
-      "rcept_no": "20261127800683",
-      "ticker": "396690",
-      "title": "주주총회소집결의              ",
-      "filed_at": "2026-11-27",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800683",
-      "category": []
-    },
-    {
-      "rcept_no": "20261127800757",
-      "ticker": "330590",
-      "title": "기업가치제고계획(자율공시)              (2026년 이행현황)",
-      "filed_at": "2026-11-27",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800757",
-      "category": []
-    },
-    {
-      "rcept_no": "20261127801002",
-      "ticker": "404990",
-      "title": "부동산투자회사자산보관위탁계약체결              ",
-      "filed_at": "2026-11-27",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127801002",
-      "category": [
-        "임차인/공실"
-      ]
-    },
-    {
-      "rcept_no": "20261127800996",
-      "ticker": "404990",
-      "title": "부동산투자회사자산보관위탁계약해지              ",
-      "filed_at": "2026-11-27",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800996",
-      "category": [
-        "임차인/공실"
-      ]
-    },
-    {
-      "rcept_no": "20261127801139",
-      "ticker": "357120",
-      "title": "수시공시의무관련사항(공정공시)              ",
-      "filed_at": "2026-11-27",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127801139",
-      "category": []
-    },
-    {
-      "rcept_no": "20261127800989",
-      "ticker": "334890",
-      "title": "정기주주총회결과              ",
-      "filed_at": "2026-11-27",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800989",
       "category": []
     }
   ]
