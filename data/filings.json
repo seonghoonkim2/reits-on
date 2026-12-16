@@ -1,6 +1,16 @@
 {
-  "retrievedAt": "2026-12-16T03:04:14.360Z",
+  "retrievedAt": "2026-12-16T09:30:46.495Z",
   "filings": [
+    {
+      "rcept_no": "20261216801017",
+      "ticker": "400760",
+      "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+      "filed_at": "2026-12-16",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801017",
+      "category": [
+        "배당"
+      ]
+    },
     {
       "rcept_no": "20261215800599",
       "ticker": "448730",
@@ -463,30 +473,6 @@
       "title": "주주총회소집공고",
       "filed_at": "2026-12-02",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000359",
-      "category": []
-    },
-    {
-      "rcept_no": "20261202800405",
-      "ticker": "395400",
-      "title": "주주총회소집결의              ",
-      "filed_at": "2026-12-02",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800405",
-      "category": []
-    },
-    {
-      "rcept_no": "20261202000415",
-      "ticker": "377190",
-      "title": "사업보고서 (2026.09)",
-      "filed_at": "2026-12-02",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000415",
-      "category": []
-    },
-    {
-      "rcept_no": "20261202800609",
-      "ticker": "377190",
-      "title": "감사보고서제출              ",
-      "filed_at": "2026-12-02",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800609",
       "category": []
     }
   ]
