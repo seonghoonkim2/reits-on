@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-15T15:26:56.446Z",
+  "retrievedAt": "2026-12-16T03:04:14.360Z",
   "filings": [
     {
       "rcept_no": "20261215800599",
@@ -487,14 +487,6 @@
       "title": "감사보고서제출              ",
       "filed_at": "2026-12-02",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800609",
-      "category": []
-    },
-    {
-      "rcept_no": "20261201800803",
-      "ticker": "348950",
-      "title": "[기재정정]주주총회소집결의              ",
-      "filed_at": "2026-12-01",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800803",
       "category": []
     }
   ]

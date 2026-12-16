@@ -1,6 +1,6 @@
 {
   "_doc": "상장 인프라펀드(리츠 아님) 별도 데이터. 25개 리츠 기계와 분리해 정체성을 지킨다. 재무·분배금 수치는 날조하지 않고 공식 출처 링크로 연결한다. market은 fetch-data가 Yahoo에서 채운다.",
-  "retrievedAt": "2026-12-15T15:26:56.446Z",
+  "retrievedAt": "2026-12-16T03:04:14.360Z",
   "infra": [
     {
       "ticker": "088980",
@@ -40,12 +40,12 @@
         }
       ],
       "market": {
-        "price": 9420,
-        "changePct": -1.98,
-        "priceAsOf": "2026-12-15",
+        "price": 9430,
+        "changePct": 0.11,
+        "priceAsOf": "2026-12-16",
         "week52High": 11890,
         "week52Low": 9320,
-        "retrievedAt": "2026-12-15T15:26:56.446Z",
+        "retrievedAt": "2026-12-16T03:04:14.360Z",
         "priceSourceUrl": "https://finance.yahoo.com/quote/088980.KS",
         "priceSourceId": "yahoo-finance"
       }

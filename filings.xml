@@ -6,7 +6,7 @@
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://seonghoonkim2.github.io/reits-on/filings.xml" rel="self" type="application/rss+xml" />
     <description>국내 상장리츠 DART 주요 공시(소음 제외). 교육용 정보이며 투자 권유가 아닙니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0900</lastBuildDate>
     <item>
       <title>[삼성FN리츠] 부동산투자회사부동산임대</title>
       <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800599</link>
@@ -398,13 +398,6 @@
       <guid isPermaLink="false">20261202800609</guid>
       <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
       <description>정기·감사 보고서. 감사의견과 실적 추세를 확인하세요.</description>
-    </item>
-    <item>
-      <title>[제이알글로벌리츠] [기재정정]주주총회소집결의</title>
-      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800803</link>
-      <guid isPermaLink="false">20261201800803</guid>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
-      <description>주주총회 관련 공시. 배당·임원·정관 등 안건을 확인하세요.</description>
     </item>
   </channel>
 </rss>
