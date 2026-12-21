@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-17T14:32:40.132Z",
+  "retrievedAt": "2026-12-21T17:03:26.084Z",
   "filings": [
     {
       "rcept_no": "20261217800506",
@@ -465,14 +465,6 @@
       "title": "기타경영사항(자율공시)              ",
       "filed_at": "2026-12-04",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800560",
-      "category": []
-    },
-    {
-      "rcept_no": "20261203800322",
-      "ticker": "357430",
-      "title": "기타경영사항(자율공시)              ",
-      "filed_at": "2026-12-03",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800322",
       "category": []
     }
   ]
