@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-22T02:42:28.356Z",
+  "retrievedAt": "2026-12-22T15:13:45.883Z",
   "filings": [
     {
       "rcept_no": "20261222800107",
@@ -40,6 +40,70 @@
       "category": [
         "임차인/공실"
       ]
+    },
+    {
+      "rcept_no": "20261222800403",
+      "ticker": "357120",
+      "title": "부동산투자회사부동산처분              ",
+      "filed_at": "2026-12-22",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800403",
+      "category": []
+    },
+    {
+      "rcept_no": "20261222800323",
+      "ticker": "348950",
+      "title": "임시주주총회결과              ",
+      "filed_at": "2026-12-22",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800323",
+      "category": []
+    },
+    {
+      "rcept_no": "20261222800439",
+      "ticker": "357120",
+      "title": "부동산투자회사부동산처분              ",
+      "filed_at": "2026-12-22",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800439",
+      "category": []
+    },
+    {
+      "rcept_no": "20261222800416",
+      "ticker": "357120",
+      "title": "부동산투자회사부동산처분              ",
+      "filed_at": "2026-12-22",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800416",
+      "category": []
+    },
+    {
+      "rcept_no": "20261222000639",
+      "ticker": "451800",
+      "title": "사업보고서 (2026.10)",
+      "filed_at": "2026-12-22",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000639",
+      "category": []
+    },
+    {
+      "rcept_no": "20261222800857",
+      "ticker": "451800",
+      "title": "감사보고서제출              ",
+      "filed_at": "2026-12-22",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800857",
+      "category": []
+    },
+    {
+      "rcept_no": "20261222800925",
+      "ticker": "357430",
+      "title": "감사보고서제출              ",
+      "filed_at": "2026-12-22",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800925",
+      "category": []
+    },
+    {
+      "rcept_no": "20261222000662",
+      "ticker": "357430",
+      "title": "사업보고서 (2026.09)",
+      "filed_at": "2026-12-22",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000662",
+      "category": []
     },
     {
       "rcept_no": "20261217800506",
@@ -412,68 +476,6 @@
       "filed_at": "2026-12-09",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800401",
       "category": []
-    },
-    {
-      "rcept_no": "20261209000476",
-      "ticker": "395400",
-      "title": "사업보고서 (2026.09)",
-      "filed_at": "2026-12-09",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000476",
-      "category": []
-    },
-    {
-      "rcept_no": "20261208000127",
-      "ticker": "396690",
-      "title": "주주총회소집공고",
-      "filed_at": "2026-12-08",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000127",
-      "category": []
-    },
-    {
-      "rcept_no": "20261208800258",
-      "ticker": "365550",
-      "title": "타법인주식및출자증권취득결정              ",
-      "filed_at": "2026-12-08",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800258",
-      "category": [
-        "자산"
-      ]
-    },
-    {
-      "rcept_no": "20261208800486",
-      "ticker": "293940",
-      "title": "정기주주총회결과              ",
-      "filed_at": "2026-12-08",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800486",
-      "category": []
-    },
-    {
-      "rcept_no": "20261208800488",
-      "ticker": "145270",
-      "title": "부동산투자회사자금차입              ",
-      "filed_at": "2026-12-08",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800488",
-      "category": [
-        "차입/만기"
-      ]
-    },
-    {
-      "rcept_no": "20261207800706",
-      "ticker": "396690",
-      "title": "[기재정정]자본잠식50%이상또는매출액50억원미만사실발생              ",
-      "filed_at": "2026-12-07",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800706",
-      "category": []
-    },
-    {
-      "rcept_no": "20261207800541",
-      "ticker": "395400",
-      "title": "부동산투자회사자금차입              ",
-      "filed_at": "2026-12-07",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800541",
-      "category": [
-        "차입/만기"
-      ]
     }
   ]
 }
