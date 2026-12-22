@@ -1,6 +1,46 @@
 {
-  "retrievedAt": "2026-12-21T17:03:26.084Z",
+  "retrievedAt": "2026-12-22T02:42:28.356Z",
   "filings": [
+    {
+      "rcept_no": "20261222800107",
+      "ticker": "448730",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-22",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800107",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261222800106",
+      "ticker": "448730",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-22",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800106",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261222800105",
+      "ticker": "448730",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-22",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800105",
+      "category": [
+        "임차인/공실"
+      ]
+    },
+    {
+      "rcept_no": "20261222800104",
+      "ticker": "448730",
+      "title": "부동산투자회사부동산임대              ",
+      "filed_at": "2026-12-22",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800104",
+      "category": [
+        "임차인/공실"
+      ]
+    },
     {
       "rcept_no": "20261217800506",
       "ticker": "481850",
@@ -434,38 +474,6 @@
       "category": [
         "차입/만기"
       ]
-    },
-    {
-      "rcept_no": "20261207000263",
-      "ticker": "348950",
-      "title": "주주총회소집공고",
-      "filed_at": "2026-12-07",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000263",
-      "category": []
-    },
-    {
-      "rcept_no": "20261204800714",
-      "ticker": "481850",
-      "title": "기타경영사항(자율공시)              ",
-      "filed_at": "2026-12-04",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800714",
-      "category": []
-    },
-    {
-      "rcept_no": "20261204800579",
-      "ticker": "400760",
-      "title": "기타경영사항(자율공시)              ",
-      "filed_at": "2026-12-04",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800579",
-      "category": []
-    },
-    {
-      "rcept_no": "20261204800560",
-      "ticker": "338100",
-      "title": "기타경영사항(자율공시)              ",
-      "filed_at": "2026-12-04",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800560",
-      "category": []
     }
   ]
 }
