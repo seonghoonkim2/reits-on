@@ -1,6 +1,14 @@
 {
-  "retrievedAt": "2026-12-24T14:59:58.494Z",
+  "retrievedAt": "2026-12-28T18:02:23.300Z",
   "filings": [
+    {
+      "rcept_no": "20261228800543",
+      "ticker": "481850",
+      "title": "기타경영사항(종속회사의주요경영사항)              ",
+      "filed_at": "2026-12-28",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800543",
+      "category": []
+    },
     {
       "rcept_no": "20261224000132",
       "ticker": "357430",
@@ -477,14 +485,6 @@
       "title": "[기재정정]주요사항보고서(회생절차개시신청)",
       "filed_at": "2026-12-11",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000568",
-      "category": []
-    },
-    {
-      "rcept_no": "20261210800300",
-      "ticker": "293940",
-      "title": "기타경영사항(자율공시)              ",
-      "filed_at": "2026-12-10",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800300",
       "category": []
     }
   ]
