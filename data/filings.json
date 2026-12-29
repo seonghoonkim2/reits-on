@@ -1,6 +1,32 @@
 {
-  "retrievedAt": "2026-12-28T18:02:23.300Z",
+  "retrievedAt": "2026-12-29T15:54:39.039Z",
   "filings": [
+    {
+      "rcept_no": "20261229800515",
+      "ticker": "448730",
+      "title": "주주총회소집결의              ",
+      "filed_at": "2026-12-29",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800515",
+      "category": []
+    },
+    {
+      "rcept_no": "20261229800473",
+      "ticker": "448730",
+      "title": "부동산투자회사금전배당결정              ",
+      "filed_at": "2026-12-29",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800473",
+      "category": [
+        "배당"
+      ]
+    },
+    {
+      "rcept_no": "20261229801068",
+      "ticker": "348950",
+      "title": "투자판단관련주요경영사항              ",
+      "filed_at": "2026-12-29",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801068",
+      "category": []
+    },
     {
       "rcept_no": "20261228800543",
       "ticker": "481850",
@@ -469,22 +495,6 @@
       "title": "[기재정정]기타경영사항(자율공시)(종속회사의주요경영사항)              ",
       "filed_at": "2026-12-11",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800794",
-      "category": []
-    },
-    {
-      "rcept_no": "20261211800634",
-      "ticker": "365550",
-      "title": "수시공시의무관련사항(공정공시)              ",
-      "filed_at": "2026-12-11",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800634",
-      "category": []
-    },
-    {
-      "rcept_no": "20261211000568",
-      "ticker": "348950",
-      "title": "[기재정정]주요사항보고서(회생절차개시신청)",
-      "filed_at": "2026-12-11",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000568",
       "category": []
     }
   ]
