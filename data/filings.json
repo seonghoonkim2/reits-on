@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-29T15:54:39.039Z",
+  "retrievedAt": "2026-12-30T01:54:11.315Z",
   "filings": [
     {
       "rcept_no": "20261229800515",
@@ -487,14 +487,6 @@
       "title": "수시공시의무관련사항(공정공시)              ",
       "filed_at": "2026-12-11",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800905",
-      "category": []
-    },
-    {
-      "rcept_no": "20261211800794",
-      "ticker": "365550",
-      "title": "[기재정정]기타경영사항(자율공시)(종속회사의주요경영사항)              ",
-      "filed_at": "2026-12-11",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800794",
       "category": []
     }
   ]
